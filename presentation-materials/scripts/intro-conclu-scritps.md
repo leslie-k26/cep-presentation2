@@ -12,7 +12,7 @@ Well, here's the twist: **none of it actually happened.**
 
 According to a November 2026 report by McGill University's Centre for Media, Technology and Democracy, this completely fabricated story appeared in 161 videos across 129 accounts and received 5.1 million views.
 
-Even more surprising, only 6.3% of commenters questioned whether the videos were fake or propaganda.
+Even more surprising, across this whole network of deepfake videos, only 6.3% of commenters questioned whether they were fake or propaganda.
 
 So, how did AI make a completely fictional story look so real, and more importantly, how can we tell what's real and what's not?
 
