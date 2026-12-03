@@ -6,7 +6,7 @@ Format: `- [Title](url) — what it backs up, who added it`
 
 ## Research
 
+- [Stolen Faces: An Inauthentic TikTok and Instagram Network Inflaming the U.S.–Canada Trade War (McGill CMTD, Nov 12, 2026)](https://mediatechdemocracy.com/en/publications/stolen-faces_2026/) - the main report: fake 48-hour ultimatum / $8B defence contracts story, 161 videos, 129 accounts, 5.1M views, 6.3% of commenters, added by Leslie
+- [TikTok says it has taken down deepfake videos spreading trade falsehoods (The Canadian Press via BNN Bloomberg, Nov 13, 2026)](https://www.bnnbloomberg.ca/tariffs/2026/11/13/tiktok-says-it-has-taken-down-deepfake-videos-spreading-trade-falsehoods/) - TikTok says it has taken down accounts associated with a network that uses deepfakes to spread divisive and false content to Canadians, added by Leslie
 
 ## Media (images, audio, footage, etc.)
-
-``
