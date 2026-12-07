@@ -13,14 +13,15 @@ Format: `- [Title](url) — what it backs up, who added it`
 - [Stolen Faces: An Inauthentic TikTok and Instagram Network Inflaming tㄴhe U.S.–Canada Trade War](https://mediatechdemocracy.com/files/publications/stolen-faces-incident.pdf) — Supports Segment 3’s example of the false $8 billion defence-contract claim and the 6.3% figure for commenters who questioned the videos. Added by Jiaying Chen.
 
 ### Segment 4 – Original Media
-- Figure 1 – Original and Fake Video Comparison
-  - Source: McGill University, Centre for Media, Technology and Democracy.
-  - Report: Stolen Faces (2026).
-  - Page: 3
-  - URL: https://mediatechdemocracy.com/files/publications/stolen-faces-incident.pdf#page=3
 
-- Figure 4 – TikTok Comment Analysis
-  - Source: McGill University, Centre for Media, Technology and Democracy.
-  - Report: Stolen Faces (2026).
-  - Page: 5
-  - URL: https://mediatechdemocracy.com/files/publications/stolen-faces-incident.pdf#page=5
+- [Facebook Deepfake Detection Challenge – Original vs. Deepfake Face Comparison](https://ai.meta.com/datasets/dfdc/) — Visual example of a face-swapping deepfake showing an original woman and a manipulated version. Originally featured in Will Knight’s MIT Technology Review article, “Facebook is making its own AI deepfakes to head off a disinformation disaster.” Added by Jinny.
+
+- [Why do DALL-E/SD produce beautiful images but garbled text? – Artificial Intuition](https://artificial-intuition.beehiiv.com/p/dalle-diffusion-produce-beautiful-images-garbled-text) — Supports the example of AI-generated images containing distorted or meaningless text, such as incorrectly generated road signs. Added by Jinny.
+
+- [McGill Figure 1 – Original and Fake Video Comparison](https://mediatechdemocracy.com/files/publications/stolen-faces-incident.pdf#page=3) — Shows how an original video and a manipulated video differ, especially around the mouth and lower face. Added by Jinny.
+
+- [McGill Figure 4 – TikTok Comment Analysis](https://mediatechdemocracy.com/files/publications/stolen-faces-incident.pdf#page=5) — Shows examples of comments from users who agreed with, argued with, or identified fake videos. Added by Jinny.
+
+- [Why Do AI Models Sometimes Produce Images with Six Fingers? – Ursina Sanderink](https://medium.com/@sanderink.ursina/why-do-ai-models-sometimes-produce-images-with-six-fingers-da4cd53f3313) — Supports the example of AI-generated hands with extra or distorted fingers and explains why these visual errors occur. Added by Jinny.
+
+- [Synthesizing Obama: Learning Lip Sync from Audio – Suwajanakorn et al. (2017)](https://grail.cs.washington.edu/projects/AudioToObama/siggraph17_obama.pdf) — Research example comparing original Obama footage with AI-generated lip-synced video. Added by Jinny.
