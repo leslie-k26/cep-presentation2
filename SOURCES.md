@@ -10,3 +10,10 @@ Format: `- [Title](url) — what it backs up, who added it`
 
 ## Media (images, audio, footage, etc.)
 - [Stolen Faces: An Inauthentic TikTok and Instagram Network Inflaming the U.S.–Canada Trade War](https://mediatechdemocracy.com/files/publications/stolen-faces-incident.pdf) — Supports Segment 3’s example of the false $8 billion defence-contract claim and the 6.3% figure for commenters who questioned the videos. Added by Jiaying Chen.
+
+### Segment 3 original media
+
+- Presentation slides — created by Jiaying Chen.
+- Audio narration — recorded by Jiaying Chen.
+- On-camera footage — recorded by Jiaying Chen.
+- Edited Segment 3 video — produced by Jiaying Chen.
