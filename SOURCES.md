@@ -15,7 +15,6 @@ Format: `- [Title](url) — what it backs up, who added it`
 - Canadian Security Intelligence Service. (2023). *The Evolution of Disinformation: A Deepfake Future.* [https://www.canada.ca/en/security-intelligence-service/corporate/publications/the-evolution-of-disinformation-a-deepfake-future/the-evolution-of-disinformation-a-deepfake-future.html](https://www.canada.ca/en/security-intelligence-service/corporate/publications/the-evolution-of-disinformation-a-deepfake-future/the-evolution-of-disinformation-a-deepfake-future.html)
 
 ## Media (images, audio, footage, etc.)
-
 - [Cole Bennett on being a victim of AI deepfake videos](https://www.tiktok.com/@cole.notcole/video/7707795489202261269) — First-hand account from Edmonton political commentator Cole Bennett, whose face/voice was used in AI deepfakes; backs up the real-world harm to creators and the need for viewer awareness. Added by Leslie
 - [CBC News: AI-altered Mark Carney video used to promote scam website](https://www.youtube.com/watch?v=SsU_jrlUrc4) — CBC report showing a real Carney speech with his mouth movements redrawn by AI to promote a scam site; backs up how deepfakes of politicians are used for fraud. Added by Leslie
 - [CBC: AI deepfakes make influencers say things they never said, interview with Aengus Bridgman](https://www.youtube.com/shorts/fiaVST1IH8I) — CBC interview with Aengus Bridgman (McGill assistant professor) on Canadian Digital Media Research Network findings; backs up that Canadian influencers' likenesses are being altered by AI at scale. Added by Leslie
