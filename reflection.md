@@ -83,3 +83,17 @@ When researching statistics about the trade war, I had to double-check the numbe
 Although the generated visuals were great, they did not always include real-world examples that would help viewers better understand the topic. Our team had to find and include those examples ourselves.
 
 Another challenge was editing the video while waiting for my teammates to upload their sections. Matching the pacing and speed between different video sections and the visual ChatGPT generated took more time than expected.
+
+### Jiaying Chen
+
+#### B1. How You Used AI During Reasearch
+I used ChatGPT to organize my research notes, revise a few lines of my script. For Segment 3, I found on why deepfakes matter, using the McGill report's example of a false claim about U.S. defence contracts.
+
+#### B2. What Worked Well
+ChatGPT helped me turn my research notes into a short script that sounded natural when I read it aloud. It also helped me plan one slide for the statistic and another that clearly labelled the defence contract story as a false claim. Showing one point at a time made the section easier to follow.
+
+#### B3. What Did Not Work Well
+The wording of the “over 93%” statistic needed a closer look. I checked what the report actually measured and revised the script to say that over 93% of commenters did not raise doubts in their comments. This kept the focus on what people wrote.
+
+#### B4. Overall Reflection
+This project made me more careful about about how I explain statistics. Next time, I would write down what each number measures as I take notes. I would still use AI for occasional wording suggestions and check the final phrasing against the orginal source.
