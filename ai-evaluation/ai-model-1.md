@@ -19,4 +19,4 @@
 ---
 
 ## Important Reminder (please delete when submit final version)
-Crissy and Lucas, any reflection you write MUST be moved into `reflection.md` at the root. Only prompt and AI's response stays here
+Crissy, any reflection you write MUST be moved into `reflection.md` at the root. Only the prompt and AI's full response should stay in this file.
