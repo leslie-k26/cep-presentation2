@@ -87,13 +87,13 @@ Another challenge was editing the video while waiting for my teammates to upload
 ### Jiaying Chen
 
 #### B1. How You Used AI During Reasearch
-I used ChatGPT to organize my research notes, revise a few lines of my script. For Segment 3, I found on why deepfakes matter, using the McGill report's example of a false claim about U.S. defence contracts.
+I used ChatGPT to organize my research notes and revise a few lines of my script. For Segment 3, I focused on why deepfakes matter, using the McGill report's example of a false claim about U.S. defence contracts.
 
 #### B2. What Worked Well
 ChatGPT helped me shorten a few sentences in my script. The shorter wording sounded more natural when I read it aloud and made my segment easier to record.
 
 #### B3. What Did Not Work Well
-The original wording of the statistic felt a little flat when I read it aloud. After getting feedback on my script, I rephrase the static to say that over 93% of commenters didn't question the videos in the their comments. This made the same finding stand out more in the video.
+The original wording of the statistic felt a little flat when I read it aloud. After getting feedback on my script, I rephrased the statistic to say that over 93% of commenters didn't question the videos in their comments. This made the same finding stand out more in the video.
 
 #### B4. Overall Reflection
-This project made me more careful about about how I explain statistics. Next time, I would write down what each number measures as I take notes. I would still use AI for occasional wording suggestions and check the final phrasing against the orginal source.
+This project made me more careful about how I explain statistics. Next time, I would write down what each number measures as I take notes. I would still use AI for occasional wording suggestions and check the final phrasing against the orginal source.
