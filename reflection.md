@@ -26,34 +26,6 @@
 
 ## Part B — AI Research Assistance Reflection
 
-### Crissy
-
-#### B1. How You Used AI During Research
-<!-- Which AI tools did you use? For what tasks? -->
-
-#### B2. What Worked Well
-<!-- Most useful thing AI did. Specific example: what you asked + what it gave you. -->
-
-#### B3. What Did Not Work Well
-<!-- At least one specific example of wrong, outdated, or unhelpful info. What did you double-check or fix? -->
-
-#### B4. Overall Reflection
-<!-- How did AI change how you worked? Would you use it the same way next time? Most important lesson about AI as a tool? -->
-
-### Jinny
-
-#### B1. How You Used AI During Research
-<!-- Which AI tools did you use? For what tasks? -->
-
-#### B2. What Worked Well
-<!-- Most useful thing AI did. Specific example: what you asked + what it gave you. -->
-
-#### B3. What Did Not Work Well
-<!-- At least one specific example of wrong, outdated, or unhelpful info. What did you double-check or fix? -->
-
-#### B4. Overall Reflection
-<!-- How did AI change how you worked? Would you use it the same way next time? Most important lesson about AI as a tool? -->
-
 ### Leslie
 
 #### B1. How You Used AI During Research
