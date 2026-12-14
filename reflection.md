@@ -26,20 +26,6 @@
 
 ## Part B — AI Research Assistance Reflection
 
-### Crissy
-
-#### B1. How You Used AI During Research
-<!-- Which AI tools did you use? For what tasks? -->
-
-#### B2. What Worked Well
-<!-- Most useful thing AI did. Specific example: what you asked + what it gave you. -->
-
-#### B3. What Did Not Work Well
-<!-- At least one specific example of wrong, outdated, or unhelpful info. What did you double-check or fix? -->
-
-#### B4. Overall Reflection
-<!-- How did AI change how you worked? Would you use it the same way next time? Most important lesson about AI as a tool? -->
-
 ### Jinny
 
 #### B1. How You Used AI During Research
@@ -99,3 +85,17 @@ When researching statistics about the trade war, I had to double-check the numbe
 Although the generated visuals were great, they did not always include real-world examples that would help viewers better understand the topic. Our team had to find and include those examples ourselves.
 
 Another challenge was editing the video while waiting for my teammates to upload their sections. Matching the pacing and speed between different video sections and the visual ChatGPT generated took more time than expected.
+
+### Jiaying Chen
+
+#### B1. How You Used AI During Reasearch
+I used ChatGPT to organize my research notes and revise a few lines of my script. For Segment 3, I focused on why deepfakes matter, using the McGill report's example of a false claim about U.S. defence contracts.
+
+#### B2. What Worked Well
+ChatGPT helped me shorten a few sentences in my script. The shorter wording sounded more natural when I read it aloud and made my segment easier to record.
+
+#### B3. What Did Not Work Well
+The original wording of the statistic felt a little flat when I read it aloud. After getting feedback on my script, I rephrased the statistic to say that over 93% of commenters didn't question the videos in their comments. This made the same finding stand out more in the video.
+
+#### B4. Overall Reflection
+This project made me more careful about how I explain statistics. Next time, I would write down what each number measures as I take notes. I would still use AI for occasional wording suggestions and check the final phrasing against the orginal source.
