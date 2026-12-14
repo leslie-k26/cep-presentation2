@@ -26,6 +26,36 @@
 
 ## Part B — AI Research Assistance Reflection
 
+### Jinny
+
+#### B1. How You Used AI During Research
+
+I used ChatGPT to support my research for Segment 2 and Segment 4.
+
+For Segment 2, I used ChatGPT to understand how AI creates deepfake images, videos, and audio. It also helped me find and organize information about how deepfakes are made.
+
+For Segment 4, I used ChatGPT to research how to identify deepfake videos, such as unusual facial movements, mismatched lip movements, and changes in voice. It also helped me organize my findings and format the research in Markdown for our GitHub repository.
+
+#### B2. What Worked Well
+
+The most useful part was getting help with understanding difficult information and organizing my research. ChatGPT explained unfamiliar topics in simpler language and helped me identify the main points for both segments.
+
+It also helped me organize my findings clearly and prepare the information for our project. This saved me time and made the research process easier.
+
+#### B3. What Did Not Work Well
+
+Sometimes, ChatGPT provided too much information or explanations that were more detailed than what I needed for the project. I had to review the responses and choose the information that was most relevant to my assigned segments.
+
+I also needed to check the original sources to make sure the information was accurate and reliable. This helped me understand that AI responses should not always be accepted without checking them.
+
+#### B4. Overall Reflection
+
+Using ChatGPT helped me understand new topics and complete my research more efficiently.
+
+However, I learned that AI is a useful tool for supporting research, but it cannot replace checking reliable sources and making my own decisions.
+
+In the future, I would continue using AI to help organize information and understand difficult topics, but I would always verify the information before using it in my work.
+
 ### Leslie
 
 #### B1. How You Used AI During Research
