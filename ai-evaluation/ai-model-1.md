@@ -9,7 +9,7 @@
 ## Prompt
 Please evaluate our CEP146 group project, “Seeing Isn’t Believing,” about deepfakes and AI-generated misinformation.
 
-Final video: https://youtu.be/vu_r5c1rR3A
+Final video: is attched
 GitHub repository: https://github.com/leslie-k26/cep-presentation2
 
 Start by opening both links. List what you were actually able to review. For the video, state whether you could play it, read a transcript, or only see the video page. For GitHub, name the files and collaboration records you inspected.
@@ -32,136 +32,97 @@ Give a total out of 100 only if you can score all four categories. Otherwise, gi
 ---
 
 ## Full Response
-# **CEP146 Project Evaluation — Seeing Isn’t Believing**
 
-**Topic:** Deepfakes and AI-Generated Misinformation\
+# **CEP146 Group Project Evaluation**
+
+## **“Seeing Isn’t Believing” — Deepfakes and AI-Generated Misinformation**
+
+**Evaluator:** OpenAI ChatGPT\
+**Model and version:** GPT-6.2\
 **Evaluation date:** December 13, 2026\
-**AI evaluator:** ChatGPT (GPT-6.2)\
-**Maximum possible score:** 100 points
+**Assessment framework:** Four categories, each worth 25 points.
 
-## **1. Materials accessed and reviewed**
+## **1. Source access and verification**
 
-I attempted to access both links before evaluating the project.
+I successfully accessed the uploaded MP4 video file and the public GitHub repository. This evaluation distinguishes between directly verified evidence, written project materials, and elements that could not be independently assessed.
 
-| Project material                                                                            | Access status              |
-| ------------------------------------------------------------------------------------------- | -------------------------- |
-| [Final YouTube video](https://youtu.be/vu_r5c1rR3A?utm_source=chatgpt.com)                  | Direct access unsuccessful |
-| [GitHub repository](https://github.com/leslie-k26/cep-presentation2?utm_source=chatgpt.com) | Successfully accessed      |
-| GitHub branches                                                                             | Successfully accessed      |
-| GitHub commit history                                                                       | Successfully accessed      |
-| GitHub issues and pull requests                                                             | Successfully accessed      |
+The video file, `final-final.mp4`, contains both video and audio tracks, has a resolution of 1920 × 1080, and runs for **2 minutes and 54.27 seconds**. It therefore satisfies the required duration of 2:30–3:00.
 
-### **Video access limitations**
+The [GitHub repository](https://github.com/leslie-k26/cep-presentation2?utm_source=chatgpt.com) is publicly accessible. Its main page displays 61 commits and dedicated folders for research, presentation materials, and AI evaluation. The README also provides the project overview, research findings, presentation link, and discussion question.&#x20;
 
-I could not play the YouTube video, retrieve its transcript, or successfully load the video page.
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
 
-However, [Pull Request #32](https://github.com/leslie-k26/cep-presentation2/pull/32?utm_source=chatgpt.com), which documents the final video editing and upload, reports a video duration of **2 minutes and 54 seconds**. This satisfies the required 2:30–3:00 duration according to the repository documentation, although I cannot independently confirm the runtime through YouTube.
+leslie-k26/cep-presentation2 · GitHub
 
-I will distinguish between evidence found in the repository and aspects of the final video that require direct audiovisual access.
 
-### **GitHub files and collaboration records inspected**
 
-I used the GitHub connector to access the public repository and read the following files on its `main` branch.
+### **Materials actually reviewed**
 
-| File or directory                 | Material reviewed                                |
-| --------------------------------- | ------------------------------------------------ |
-| `README.md`                       | Project landing page and video link              |
-| `SOURCES.md`                      | Research references and media credits            |
-| `reflection.md`                   | Part A and all three members' Part B reflections |
-| `ai-evaluation/`                  | Both AI model evaluation templates               |
-| `presentation-materials/scripts/` | All four presentation script files               |
-| `research-notes/`                 | All four research note files                     |
+| Material                           | Access and verification                                                                                  |
+| ---------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `final-final.mp4`                  | Successfully extracted and inspected visual frames at eight-second intervals, including the final frame. |
+| Video audio                        | Audio track exists, but spoken delivery was not directly assessed.                                       |
+| YouTube link                       | Attempted to open; inaccessible in this evaluation.                                                      |
+| `README.md`                        | Read successfully.                                                                                       |
+| `SOURCES.md`                       | Read successfully.                                                                                       |
+| `reflection.md`                    | Read both the Part A headings and all three Part B reflections.                                          |
+| GitHub Issues                      | Inspected the open issue listing and accessed Issue #18.                                                 |
+| GitHub Pull Requests               | Inspected the PR listing and PR #39, including commits, approval and reviewer feedback.                  |
+| Complete branch and commit history | Full history could not be retrieved through the public web pages.                                        |
+| Presentation transcript            | No verified transcript available.                                                                        |
 
-I also inspected the branch list, 30 recent commit records, issue and pull request listings, and detailed review conversations from PRs #16, #26, #32, #35 and #36.
-
-I did not play the individual media files or independently inspect the final video's visual and audio content.
+I reviewed the actual video visually, rather than relying exclusively on its title or YouTube page. However, I did not watch and listen to it continuously as a human viewer would.
 
 ## **2. Content & Presentation**
 
-# **Not assessed**
+The presentation demonstrates a coherent progression from a real-world misinformation example to the technology behind deepfakes, their consequences, detection methods, and audience responsibility.
 
-25 possible points
+| Approx. timestamp | Observed content                                     | Assessment                                                     |
+| ----------------- | ---------------------------------------------------- | -------------------------------------------------------------- |
+| 0:08–0:24         | False news claims and the McGill research example    | Relevant, attention-grabbing introduction.                     |
+| 0:32–0:40         | Comment statistics and transition into AI technology | Effective statistical visualization.                           |
+| 0:48–1:12         | Lip-sync AI, voice cloning and real-world examples   | Accessible visual explanation of deepfake technology.          |
+| 1:20–1:36         | Comment statistics and social consequences           | Connects misinformation to real-world harm.                    |
+| 1:44–2:16         | Facial, visual and audio detection clues             | Practical advice with appropriate qualifications.              |
+| 2:24–2:53         | Conclusion and discussion question                   | Returns to the central theme and encourages critical thinking. |
 
-The written presentation materials demonstrate good organization, accessible explanations and a relevant real-world example. However, a complete numerical score would require access to the actual video.
+**Visual presentation:** The video uses consistent typography, colours, animated diagrams, statistical visualizations and presenter camera windows. These elements support the subject matter rather than simply decorating the presentation.
 
-| Assessment criterion         | Finding                                                                                  |
-| ---------------------------- | ---------------------------------------------------------------------------------------- |
-| Content accuracy             | Generally sound based on written materials; external source verification remains limited |
-| Clarity                      | Strong in the scripts                                                                    |
-| Organization                 | Logical progression between segments                                                     |
-| Video duration               | Reported as 2:54; meets requirement if accurate                                          |
-| Speaking and delivery        | Not assessed                                                                             |
-| Visual and audio quality     | Not assessed                                                                             |
-| On-camera team participation | Not assessed; contributions documented on GitHub                                         |
-| Closing discussion question  | Strong in the written script; actual delivery not verified                               |
+**Team participation:** Multiple presenters are visibly included, with transitions between presentation segments. Exact speaking-time distribution and individual vocal delivery remain **Not assessed**.
 
-### **Content strengths**
+**Closing discussion question:** The final frames ask whether platforms or users should be responsible for identifying fake content. This is consistent with the more detailed discussion question in `README.md` and creates a meaningful opportunity for debate rather than a simple factual response.&#x20;
 
-The presentation follows a logical structure:
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
 
-**Introduction**
+leslie-k26/cep-presentation2 · GitHub
 
-Introduce a real-world misinformation case.
 
-**Segment 2 — How AI did it**
 
-Explain synthetic voices and manipulated lip movements.
+### **Segment 3 — Statistical accuracy**
 
-**Segment 3 — Why it matters**
+At approximately **1:20**, the video displays 93.7% alongside a statement indicating that the commenters did not express doubt.
 
-Explain the consequences of misinformation and declining trust.
+This is importantly different from claiming that 93.7% of viewers believed the misinformation. An absence of expressed skepticism does not establish an individual's actual beliefs.
 
-**Segment 4 — How to spot deepfakes**
+The visual wording is consistent with the team's documented interpretation in `SOURCES.md`, which identifies 6.3% as the proportion of commenters who questioned the videos.&#x20;
 
-Provide practical verification strategies.
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
 
-**Conclusion and discussion**
+GitHub
 
-Encourage critical thinking about responsibility.
 
-Segment 2 makes a technical subject understandable through the analogy of putting words in someone's mouth. Segment 4 appropriately explains that visual inconsistencies are warning signs rather than definitive proof that a video is fake. Its recommendation to check original sources and trusted news is particularly valuable.
 
-### **Segment 3: Evaluation of the “over 93%” statistic**
+The precise spoken wording of the statistic is **Not assessed**, because I could not independently verify the narration.
 
-The [Segment 3 script](https://github.com/leslie-k26/cep-presentation2/blob/main/presentation-materials/scripts/segment-3-script.md?utm_source=chatgpt.com) states:
+One additional issue worth checking is that the visual at approximately 0:24 displays 117 accounts, while `SOURCES.md` records 129 accounts alongside the 161-video figure. These numbers may refer to different subsets of the research, so this is a potential discrepancy rather than a confirmed factual error.
 
-> In the McGill study, over 93 percent of commenters didn't raise doubts about the videos in their comments.
+**Accuracy and delivery limitations:** The referenced research and media sources are documented, but not every external claim was independently fact-checked. Pronunciation, vocal pacing, audio quality and spoken clarity were not assessed.
 
-The wording clearly identifies what the statistic measures: **doubts expressed publicly in comments, rather than commenters' actual private beliefs.**
+**Category score: Not assessed (out of 25).** The visual presentation is strong, but I am withholding the full category score because spoken delivery and precise narration are significant components of the requested rubric.
 
-#### **Reported findings in the project research notes**
+**Concrete improvement:** Provide a timestamped transcript of the final video, including the exact statistical wording, so evaluators can verify narration alongside the visuals.
 
-# **93.7%**
-
-## **6.3%**
-
-Did not publicly flag or question the videos
-
-Publicly flagged or questioned the videos
-
-Calculated from the 6.3% figure reported in the repository's research notes. This is not a measurement of belief or disbelief.
-
-The calculation is mathematically consistent: 100% − 6.3% = 93.7%.
-
-The [Segment 3 research notes](https://github.com/leslie-k26/cep-presentation2/blob/main/research-notes/segment-3-research-notes.md?utm_source=chatgpt.com) also explicitly distinguish publicly expressed reactions from broader possible consequences of deepfakes.
-
-One remaining consideration is that the statistic applies to the wider network studied, not exclusively to videos about the fabricated defence-contract story. The introduction notes acknowledge this distinction.
-
-**Verdict:** The written Segment 3 wording meets the requested clarification. Its exact spoken delivery in the final video is not assessed.
-
-### **Closing discussion question**
-
-The [introduction and conclusion script](https://github.com/leslie-k26/cep-presentation2/blob/main/presentation-materials/scripts/intro-conclu-scritps.md?utm_source=chatgpt.com) ends with a question about how responsibility for AI-generated misinformation should be divided between social media platforms and individual users.
-
-This is an effective discussion question because it is open-ended, directly related to the presentation and encourages ethical reasoning rather than simple factual recall.
-
-**Concrete improvement:** Make the scope of the 93% statistic explicit by identifying the wider network studied, and provide a timestamped transcript of the final video so that its wording and delivery can be checked independently.
-
-### **Additional source verification**
-
-I also successfully accessed the original [McGill report, *Stolen Faces*, published November 12, 2026](https://mediatechdemocracy.com/en/publications/stolen-faces_2026/?utm_source=chatgpt.com).
-
-The report confirms the 6.3% statistic, the fabricated defence-contract story, the 5.1 million views associated with that story, and the use of synthetic voices and manipulated facial movements. These findings support the central factual claims in the presentation scripts.&#x20;
+**Independent source verification:** I also accessed the original [McGill research report, *Stolen Faces*](https://mediatechdemocracy.com/en/publications/stolen-faces_2026/?utm_source=chatgpt.com). It confirms the 6.3% statistic and reports that the fabricated story appeared in 161 videos across 129 accounts. The account count displayed in the presentation should therefore be corrected to match the original report unless another source supports it.&#x20;
 
 [image](https://www.google.com/s2/favicons?domain=https://mediatechdemocracy.com\&sz=32)
 
@@ -169,140 +130,147 @@ CMTD
 
 
 
-No video timestamps are available for independent verification.
-
-## **3. GitHub Collaboration**
-
-# **24/25**
-
-Excellent
-
-The repository demonstrates substantial evidence of genuine teamwork, task delegation, constructive feedback and iterative improvement.
-
-### **Evidence of collaboration**
-
-I identified 10 available branches, including `main`, `leslie`, `Jihyun`, `jiayingchen-segment-3`, `15-segment-3-media`, `final-edit` and individual reflection branches.
-
-The recent commit history contains contributions from all three remaining team members: Leslie, Jinny and Jiaying Chen (Crissy).
-
-| Collaboration record                                                                          | Evidence                                                                                                                                                 |
-| --------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Issue #14](https://github.com/leslie-k26/cep-presentation2/issues/14?utm_source=chatgpt.com) | Clearly defined research and script requirements for Segment 3.                                                                                          |
-| [PR #16](https://github.com/leslie-k26/cep-presentation2/pull/16?utm_source=chatgpt.com)      | Leslie provided detailed feedback on Crissy's script, including the opening hook, statistic and transition. Both teammates subsequently approved the PR. |
-| [PR #26](https://github.com/leslie-k26/cep-presentation2/pull/26?utm_source=chatgpt.com)      | Team members discussed source organization, unnecessary JPG files and media requirements. Leslie resolved a merge conflict in `SOURCES.md`.              |
-| [PR #29](https://github.com/leslie-k26/cep-presentation2/pull/29?utm_source=chatgpt.com)      | Jinny contributed research on deepfake technologies.                                                                                                     |
-| [PR #32](https://github.com/leslie-k26/cep-presentation2/pull/32?utm_source=chatgpt.com)      | Leslie assembled the final video and received positive feedback from both teammates.                                                                     |
-| [PR #34](https://github.com/leslie-k26/cep-presentation2/pull/34?utm_source=chatgpt.com)      | The team documented reassigned responsibilities after a member left.                                                                                     |
-| [PR #36](https://github.com/leslie-k26/cep-presentation2/pull/36?utm_source=chatgpt.com)      | Both teammates provided feedback on Crissy's reflection to ensure it accurately represented the final project.                                           |
-
-The strongest evidence is not simply the number of commits or pull requests, but the quality of the interactions. PR #16 demonstrates substantive content feedback, while PR #26 demonstrates practical problem-solving and coordination.
-
-### **Repository organization**
-
-The separation of research notes, presentation materials, AI evaluations and reflections makes the repository relatively easy to navigate. Centralizing research and media citations in `SOURCES.md` is also a good organizational decision.
-
-However, the current `main` branch's `README.md` contains only the repository heading and YouTube link. [PR #37](https://github.com/leslie-k26/cep-presentation2/pull/37?utm_source=chatgpt.com) proposes a more comprehensive README but was still open when inspected.
-
-**Concrete improvement:** Review and merge PR #37 once its contents are verified, ensuring that the main README includes the project overview, team contributions, key findings, discussion question and direct links to important deliverables.
-
-## **4. AI Evaluation Setup**
+## **3. GitHub Collaboration — 23/25**
 
 # **23/25**
 
-Excellent
+92% — Strong collaboration evidence
 
-The evaluation prompt is well designed because it establishes clear assessment criteria while requiring the evaluator to distinguish verified evidence from assumptions.
+The repository demonstrates meaningful use of GitHub as a collaborative workspace rather than simply a location for submitting the finished assignment.
 
-### **What works well**
+### **Repository organization**
 
-- Four equally weighted categories establish a consistent scoring framework.
-- The prompt requires explicit disclosure of access limitations.
-- The instruction to cite specific GitHub records encourages evidence-based assessment.
-- The requirement to mark unverifiable material as “Not assessed” reduces the risk of fabricated observations.
-- The specific instruction regarding the 93% statistic encourages careful interpretation of research findings.
+The separation of research notes, presentation materials, AI evaluation files, references and reflections makes the project reasonably easy to navigate.
 
-The repository also provides separate files for recording the two AI evaluations:
+`SOURCES.md` is particularly useful because it explains the purpose of individual references and identifies contributors for many of them.&#x20;
 
-- [ai-model-1.md](https://github.com/leslie-k26/cep-presentation2/blob/main/ai-evaluation/ai-model-1.md?utm_source=chatgpt.com)
-- [ai-model-2.md](https://github.com/leslie-k26/cep-presentation2/blob/main/ai-evaluation/ai-model-2.md?utm_source=chatgpt.com)
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
 
-Both files contain designated sections for the model name, complete prompt and unedited response.
+GitHub
 
-### **Limitations**
 
-The principal limitation is that providing a YouTube link does not guarantee that an AI evaluator can access its audiovisual content. This prevented me from fully assessing the presentation.
 
-Additionally, the four categories have equal weights, but there is no detailed allocation of points within each category. Different AI models may therefore apply different scoring standards.
+### **Branches and commits**
 
-Both evaluation files currently contain templates rather than completed evaluations. Their final contents are **pending**, and I have not treated their current emptiness as a deduction because this evaluation is part of the process of completing them.
+Although the public branch and commit-history pages initially failed to load, I subsequently retrieved 11 branch names and inspected 20 recent commit records through the GitHub integration.
 
-**Concrete improvement:** Provide both AI models with the same timestamped final-video transcript, presentation visuals and standardized rubric, including more detailed scoring criteria within each category.
+Examples of branches inspected include:
 
-## **5. Reflection Quality**
+- `15-segment-3-media`
+- `17-crissy-reflection`
+- `18-ai-evaluation`
+- `jihyun_reflection`
+- `leslie-reflection`
+- `final-edit`
+- `jiayingchen-segment-3`
+- `main`
+
+These branches demonstrate separation of individual responsibilities and project stages.
+
+The recent commit history also shows substantive revisions, including research media integration, reflection updates, final video editing and README improvements.
+
+### **Specific collaboration evidence**
+
+| Record                                                                                        | Evidence of teamwork                                                                                                |
+| --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| [Issue #14](https://github.com/leslie-k26/cep-presentation2/issues/14?utm_source=chatgpt.com) | Assigns Segment 3 research and script responsibilities. Marked completed.                                           |
+| [Issue #15](https://github.com/leslie-k26/cep-presentation2/issues/15?utm_source=chatgpt.com) | Documents Segment 3 media requirements. Marked completed.                                                           |
+| [Issue #19](https://github.com/leslie-k26/cep-presentation2/issues/19?utm_source=chatgpt.com) | Defines Segment 4 research and script deliverables. Marked completed.                                               |
+| [Issue #18](https://github.com/leslie-k26/cep-presentation2/issues/18?utm_source=chatgpt.com) | Establishes requirements for both AI evaluations.                                                                   |
+| [PR #26](https://github.com/leslie-k26/cep-presentation2/pull/26?utm_source=chatgpt.com)      | Merge commit confirms the integration of Segment 3 media and sources.                                               |
+| [PR #32](https://github.com/leslie-k26/cep-presentation2/pull/32?utm_source=chatgpt.com)      | Merge commit documents final video assembly and upload.                                                             |
+| [PR #35](https://github.com/leslie-k26/cep-presentation2/pull/35?utm_source=chatgpt.com)      | Merge commit confirms integration of the `jihyun_reflection` branch.                                                |
+| [PR #36](https://github.com/leslie-k26/cep-presentation2/pull/36?utm_source=chatgpt.com)      | Merge commit confirms integration of the individual reflection branch.                                              |
+| [PR #39](https://github.com/leslie-k26/cep-presentation2/pull/39?utm_source=chatgpt.com)      | Shows a video-access problem being addressed through two commits, a review request, approval and reviewer feedback. |
+
+PR #39 is particularly strong evidence of collaboration. Leslie provided a backup video file to address the AI evaluator's inability to access YouTube, and Jiaying reviewed and approved the proposed changes.&#x20;
+
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
+
+GitHub
+
+
+
+**Not assessed:** The complete review history of every pull request, all individual commit diffs and the precise balance of contributions between team members. Some merged PRs were verified through their merge commits rather than their complete conversation pages.
+
+**Concrete improvement:** Add a contribution summary to `README.md` linking each member's responsibilities to their relevant issues, branches and pull requests. This would make individual contributions easier to verify.
+
+## **4. AI Evaluation Setup — 23/25**
+
+# **23/25**
+
+92% — Clear and responsible evaluation design
+
+The evaluation prompt is well structured and demonstrates an understanding of the limitations of AI-generated assessments.
+
+Its strongest features are the four equally weighted categories, explicit evidence requirements, measurable duration criterion and instructions not to invent information about inaccessible materials.
+
+The instruction to distinguish between video playback, transcript access and webpage access is especially valuable. It prevents an evaluator from presenting an assessment of written materials as though it had watched the complete presentation.
+
+The team's response to the video-access problem also demonstrates practical problem-solving. Issue #38 and PR #39 document an attempt to improve the evidence available to AI evaluators.
+
+However, two limitations remain:
+
+- The uploaded MP4 permits visual inspection but does not guarantee that every AI model can evaluate spoken audio.
+- The rubric defines the four categories but does not provide detailed scoring descriptors or point allocations for their individual criteria, leaving some grading decisions subjective.
+
+**Not assessed:** I could not open `ai-evaluation/ai-model-1.md` or `ai-evaluation/ai-model-2.md` through their public file links. Consequently, I cannot verify whether both evaluation prompts and complete responses have been preserved, or whether both models received identical materials.
+
+I have assessed the evaluation setup presented in this conversation, rather than treating the unfinished evaluation records as completed deliverables.
+
+**Concrete improvement:** Give both AI models an identical evidence package containing the MP4, timestamped transcript, repository link and more detailed scoring rubric.
+
+## **5. Reflection Quality — 22/25**
 
 # **22/25**
 
-Very good
+88% — Thoughtful reflection with specific examples
 
-I read Part B of [reflection.md](https://github.com/leslie-k26/cep-presentation2/blob/main/reflection.md?utm_source=chatgpt.com), including all four subsections for each of the three team members.
+I successfully read all three individual reflections in Part B of [`reflection.md`](https://github.com/leslie-k26/cep-presentation2/blob/main/reflection.md?utm_source=chatgpt.com).
 
-The reflections demonstrate an understanding that AI can support research and content development but cannot replace independent verification or human judgment.
+All three members address AI usage, effectiveness, limitations and lessons learned. The reflections demonstrate that the team recognizes AI as an assistive tool rather than an unquestionable source of information.
 
-### **Individual reflections**
+**Jinny — Jihyun Park**
 
-**Jinny**
+Explains how AI supported research into deepfake technology and detection methods. The reflection recognizes the need to filter excessive AI-generated information and independently verify sources.
 
-Strengths
+**Area for improvement:** Include one specific example of information that was rejected, corrected or verified.
 
-Explains how ChatGPT supported research for Segments 2 and 4, simplified unfamiliar technical concepts and helped organize findings in Markdown.
+**Leslie Nguyen**
 
-Her reflection also recognizes the need to select relevant information and verify original sources rather than accepting AI responses automatically.
+Provides examples involving visual generation, research organization, statistical context and video editing. The discussion of statistics being applied to the wrong research population demonstrates meaningful critical thinking.
 
-Area for improvement
+**Area for improvement:** Sections B3 and B4 contain substantially duplicated material. B4 should instead explain lessons learned and future changes to the research process.
 
-Include a specific example of an AI-generated explanation or source that required correction. Some observations are currently quite general.
+**Jiaying Chen — Crissy**
 
-**Leslie**
+Connects AI assistance directly to script revision and the interpretation of the McGill statistics. The reflection identifies a specific change in statistical wording and proposes documenting what each statistic measures during future research.
 
-Strengths
+**Area for improvement:** Include the original and revised script wording to demonstrate the improvement more explicitly.
 
-Provides a particularly useful example of a statistic being interpreted outside its original research context. This demonstrates that a numerical claim can be accurate while its application is misleading.
+These assessments are based on the individual entries in Part B.&#x20;
 
-Leslie also discusses AI-generated visuals, the need for real-world examples and the challenges of matching presentation pacing.
+[image](https://www.google.com/s2/favicons?domain=https://github.com\&sz=32)
 
-Area for improvement
+GitHub
 
-B4 repeats the content of B3 word for word. The overall reflection should instead explain what Leslie learned and how future AI-assisted projects would be approached differently.
 
-**Jiaying Chen (Crissy)**
-
-Strengths
-
-Provides a specific example of using ChatGPT to shorten presentation wording and make the script sound more natural when spoken.
-
-The discussion of the 93% statistic demonstrates attention to how research findings are communicated. B4 also identifies a practical future strategy: recording what each statistic measures during the research process.
-
-Area for improvement
-
-B3 could more explicitly identify a limitation of the AI's original suggestion and explain how human feedback improved it. Including the original and revised wording would strengthen the evidence of critical judgment.
 
 ### **Part A — AI Grading Reflection**
 
 Pending
 
-Sections A1–A5 are currently placeholders. They are intended to be completed after receiving both AI evaluations.
+Sections A1–A5 are currently unfilled. Since Part A is intended to be completed after receiving and comparing both AI evaluations, it has not been penalized or included in this category's score.
 
-Part A has therefore not been assessed, and no points have been deducted for its pending status. The reflection score applies exclusively to Part B, as requested.
-
-**Concrete improvement:** Revise Part B to include more concrete before-and-after examples of AI assistance, particularly correcting Leslie's duplicated B4 section and strengthening the distinction between AI suggestions and human decisions.
+**Concrete improvement:** Each member should include at least one documented before-and-after example showing an AI suggestion, the human evaluation of that suggestion and the final decision.
 
 ## **6. Final scoring summary**
 
-Assessed categories subtotal
+Verified assessment subtotal
 
-## **69/75**
+## **68/75**
 
-# **92%**
+# **90.7%**
 
 Content & Presentation
 
@@ -310,41 +278,28 @@ Not assessed
 
 GitHub Collaboration
 
-24/25
+23/25
 
 AI Evaluation Setup
 
 23/25
 
-Reflection Quality — Part B
+Reflection Quality
 
 22/25
 
-Three of four categories scored. Reflection Part A is pending.
+Three of four categories scored. Reflection score covers Part B only. No overall grade out of 100 has been assigned.
 
-**Total out of 100: Not assigned.**
+The assigned numerical scores reflect my qualitative judgment under the supplied rubric, rather than an instructor-provided detailed marking scheme. The subtotal should not be interpreted as a complete project grade.
 
-The subtotal is 69/75 (92%) for the three assessable categories. This percentage should not be interpreted as a final project grade of 92/100.
+## **7. Overall feedback**
 
-The numerical scores represent my qualitative judgment using the supplied criteria rather than an official instructor grading scheme.
+**The project's strongest point:** The integration of real-world research, explanatory visuals and critical AI literacy. The presentation goes beyond defining deepfakes by examining their social consequences and encouraging audiences to verify information rather than automatically trust visual content. The documented GitHub workflow also provides strong evidence of organized teamwork.
 
-## **7. Overall evaluation**
+**Two improvements I would prioritize:**
 
-“Seeing Isn’t Believing” demonstrates strong research practices, meaningful GitHub collaboration and thoughtful engagement with the responsible use of artificial intelligence. The written presentation balances technical explanations, real-world consequences and practical advice for recognizing misinformation.
+1\. **Strengthen factual precision and presentation accessibility.** Correct the account-count discrepancy, preserve the distinction between commenters' expressed skepticism and their actual beliefs, and provide a timestamped transcript.
 
-**The project's strongest point:** GitHub collaboration. The documented peer reviews, revisions, task assignments and merge-conflict resolution provide compelling evidence that the team worked collaboratively rather than simply combining independently completed assignments.
+2\. **Strengthen the evidence of critical AI use.** Include concrete examples of AI-generated suggestions that were revised or rejected, eliminate repeated reflection content, and complete Part A by comparing the two evaluators' actual findings and limitations.
 
-**Two priority improvements:**
-
-1. **Make the final presentation independently assessable.** Provide a timestamped transcript, confirmed runtime and presentation visuals so that both AI evaluators can assess the same material.
-2. **Strengthen the critical reflection.** Replace duplicated or general observations with specific examples showing how AI suggestions were verified, corrected, accepted or rejected through human judgment.
-
-Overall, the available evidence indicates a well-developed group project with particularly strong collaboration and research organization. A complete assessment of the final presentation remains dependent on access to the actual video.
-
-**Evaluator:** ChatGPT\
-**Model version:** GPT-6.2\
-**Evaluation method:** GitHub repository inspection, original research source verification and rubric-based assessment.\
-**Access limitation:** Final video playback and transcript unavailable.\
-**Final assessed subtotal:** 69/75.
-
-
+Overall, “Seeing Isn’t Believing” demonstrates strong visual communication, organized collaboration and thoughtful engagement with responsible AI use. Its central message is particularly relevant to the evaluation process itself: AI-generated information, including AI-generated grades, should be examined critically and verified against the available evidence.
