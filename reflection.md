@@ -8,19 +8,24 @@
 ## Part A — AI Grading Reflection
 
 ### A1. AI Model 1 — Summary
-<!-- Model name + version, score for each category, main strengths, what to improve -->
+
+ChatGPT (GPT-6.2) gave our project a subtotal of 68/75. It scored GitHub Collaboration 23/25, AI Evaluation Setup 23/25, and Reflection Quality 22/25. It reviewed the video visuals but left Content & Presentation unscored because it could not verify the narration. It highlighted our use of issues and pull requests and suggested adding a timestamped transcript. It also flagged a possible mismatch between the account count shown in the video and the count in our sources.
 
 ### A2. AI Model 2 — Summary
-<!-- Model name + version, score for each category, main strengths, what to improve -->
+
+Gemini (exact version unavailable) gave our project 85/100. It scored Content & Presentation 22/25, GitHub Collaboration 22/25, AI Evaluation Setup 21/25, and Reflection Quality 20/25. Gemini reported that it could review both the visuals and the audio. It confirmed that the 2:54 video met the time requirement and explained why the “over 93%” line in Segment 3 was clear. It also pointed out uneven audio and a repeated paragraph in Part B.
 
 ### A3. Comparison — What Was Similar? What Was Different?
-<!-- Where did they agree/disagree? Which gave more useful feedback, and why? -->
+
+Both models recognized our GitHub collaboration and suggested providing a transcript. They also pointed out repeated material in Part B. Gemini gave me more useful feedback on the video because it could discuss the spoken delivery and point to specific moments. ChatGPT was more useful for checking the research because it noticed the possible mismatch in the account count.
 
 ### A4. Do You Agree With the AI's Grade?
-<!-- Is the grade fair? Anything surprising? Anything the AI got wrong, missed, or misunderstood? -->
+
+Gemini’s 85/100 seems reasonable to me because it gave specific examples from the video and the repository. I also think ChatGPT was right to leave Content & Presentation unscored when it could not verify the audio. One thing that surprised me was that the models reported different account counts for the same video. I would check the final video and the original report before deciding whether the number needs to be corrected.
 
 ### A5. What Would You Do Differently?
-<!-- What would you change based on the feedback? What suggestion is NOT worth changing, and why? -->
+
+Next time, I would give both models the same MP4 and a timestamped transcript from the start. I would also check the audio across segments before exporting the final video and add the original and revised wording of my statistic to my Part B reflection. I would keep the closing discussion question as written because both models found it relevant to the topic.
 
 ---
 
