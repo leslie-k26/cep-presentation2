@@ -21,7 +21,7 @@ Both models recognized our GitHub collaboration and suggested providing a transc
 
 ### A4. Do You Agree With the AI's Grade?
 
-Gemini’s 85/100 seems reasonable to me because it gave specific examples from the video and the repository. I also think ChatGPT was right to leave Content & Presentation unscored when it could not verify the audio. One thing that surprised me was that the models reported different account counts for the same video. I would check the final video and the original report before deciding whether the number needs to be corrected.
+Gemini’s 85/100 seems reasonable to me because it gave specific examples from the video and the repository. I also think ChatGPT was right to leave Content & Presentation unscored because it could not verify the narration. ChatGPT reported seeing 117 accounts on screen around 0:24, while Gemini reported 129. The original McGill report says that 161 videos sharing the false story were posted by 129 accounts, which supports Gemini’s figure. I would replay that part of the final video to check whether 117 actually appears on screen before asking the team to change the graphic.
 
 ### A5. What Would You Do Differently?
 
